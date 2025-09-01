@@ -203,18 +203,5 @@ footer{
   .game, .key-colors {
     width: 100%;
     margin: 0 auto 20px;
-  }
+  }}
 
-.word-game {
-  width: 100%;
-  max-width: 1000px;
-}
-.control {
-  width: 100%;
-  max-width: 500px;
-}
-.key {
-  width: 40px;
-  height: 40px;
-  /* أو خليهم يصغرو في الموبايل */
-}
