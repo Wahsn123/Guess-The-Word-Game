@@ -193,3 +193,14 @@ footer{
     margin: 0 auto 20px;
   }
 }
+
+@media (max-width: 600px) {
+  .word-game {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  .game, .key-colors {
+    width: 100%;
+    margin: 0 auto 20px;
+  }
